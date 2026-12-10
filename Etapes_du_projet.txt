@@ -29,14 +29,16 @@ Statut :
     retenu : images isolées, latence d'inférence <= 100 ms sur CPU.
 
 
+[x] Étape 2 - Nettoyage des données                                [DAI]
+    Intégrité des fichiers, doublons exacts (MD5), quasi-doublons
+    (hachage perceptuel dHash + vérification visuelle), images
+    atypiques, harmonisation des étiquettes (classe_commune).
+    Résultat : data/dataset_propre.csv (7 273 images retenues).
+
+
 --------------------------------------------------------------------
  À FAIRE
 --------------------------------------------------------------------
-
-[ ] Étape 2 - Nettoyage des données                                [DAI]
-    Refaire dans le notebook la vérification des images (corrompues,
-    vides) et la suppression des doublons. Harmoniser les noms de
-    classes entre les deux datasets (trash <-> Miscellaneous Trash).
 
 [ ] Étape 3 - Prétraitement d'images                               [VPO]
     Redimensionnement, normalisation, égalisation d'histogramme
