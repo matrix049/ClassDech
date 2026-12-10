@@ -1,0 +1,87 @@
+====================================================================
+ ClassDech - Classification de déchets pour le tri automatisé
+ Sujet 9 : architectures légères et contraintes temps réel
+ Étapes du projet
+====================================================================
+
+Matières :
+  VPO = Vision par ordinateur
+  DAI = Développement d'application intelligente
+
+Statut :
+  [x] fait    [ ] à faire
+
+
+--------------------------------------------------------------------
+ DÉJÀ FAIT
+--------------------------------------------------------------------
+
+[x] Étape 0 - Configuration de l'environnement
+    Chemins vers les deux datasets, graine aléatoire, matériel (CPU).
+
+[x] Étape 1 - Exploration des données (EDA)                       [VPO]
+    Répartition des classes, exemples d'images, statistiques de
+    pixels (luminosité, contraste, saturation, couleurs), images
+    moyennes, comparaison RealWaste / TrashNet.
+
+[x] Étude des besoins (docs/Etude_des_besoins.docx)                [DAI]
+    Acteurs, besoins fonctionnels et non fonctionnels, scénario
+    retenu : images isolées, latence d'inférence <= 100 ms sur CPU.
+
+
+--------------------------------------------------------------------
+ À FAIRE
+--------------------------------------------------------------------
+
+[ ] Étape 2 - Nettoyage des données                                [DAI]
+    Refaire dans le notebook la vérification des images (corrompues,
+    vides) et la suppression des doublons. Harmoniser les noms de
+    classes entre les deux datasets (trash <-> Miscellaneous Trash).
+
+[ ] Étape 3 - Prétraitement d'images                               [VPO]
+    Redimensionnement, normalisation, égalisation d'histogramme
+    (CLAHE), filtres de débruitage, avec comparaisons avant / après.
+
+[ ] Étape 4 - Segmentation par seuillage + morphologie             [VPO]
+    Seuillage d'Otsu, ouverture / fermeture morphologique, contours,
+    recadrage sur l'objet. Utile car l'EDA a montré que la couleur
+    du fond dépend de la classe (risque de biais).
+
+[ ] Étape 5 - Protocole commun                                     [DAI]
+    Découpage train / validation / test identique pour tous les
+    modèles, augmentation de données, gestion du déséquilibre.
+
+[ ] Étape 6 - Méthode classique (référence)                        [VPO]
+    Caractéristiques "à la main" (histogramme de couleurs, HOG, LBP)
+    + classifieur SVM / Random Forest.
+
+[ ] Étape 7 - Volet 1 : architectures légères                [DAI + VPO]
+    MobileNetV3, EfficientNet-B0, ShuffleNetV2... Mesurer pour chacune :
+    précision, F1, nombre de paramètres, temps d'inférence sur CPU.
+
+[ ] Étape 8 - Volet 2 : notre propre CNN                     [VPO + DAI]
+    Concevoir un CNN couche par couche en justifiant chaque choix,
+    l'entraîner et le comparer au volet 1.
+
+[ ] Étape 9 - Écart labo / réel                                    [VPO]
+    Entraîner sur TrashNet, tester sur RealWaste (6 classes communes).
+    Tests de robustesse : lumière, flou, bruit.
+
+[ ] Étape 10 - Choix du modèle pour le temps réel                  [DAI]
+    Latence mesurée comparée à la cible (<= 100 ms). Optimisation du
+    modèle (quantification, export ONNX).
+
+[ ] Étape 11 - Application démo                                    [DAI]
+    Petite interface (Streamlit ou Gradio) : photo ou webcam ->
+    classe prédite + score de confiance + temps de calcul.
+
+[ ] Étape 12 - Analyse critique des limites                 [VPO + DAI]
+    Conditions d'acquisition, généralisation, biais des datasets,
+    objets qui se chevauchent.
+
+
+--------------------------------------------------------------------
+ Remarque : l'ordre et le contenu des étapes peuvent encore changer.
+ L'étude des besoins a été rédigée en parallèle de l'étape 1 ; elle
+ figure dans DÉJÀ FAIT mais n'a pas de numéro dans le notebook.
+--------------------------------------------------------------------
