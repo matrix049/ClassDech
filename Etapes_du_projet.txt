@@ -36,13 +36,15 @@ Statut :
     Résultat : data/dataset_propre.csv (7 273 images retenues).
 
 
+[x] Étape 3 - Prétraitement d'images                               [VPO]
+    Redimensionnement 224x224 (étirement), normalisation ImageNet,
+    CLAHE vs égalisation globale, filtres (gaussien, médian, bilatéral,
+    NL-means h=3) avec mesure du temps. NL-means appliqué à tout le
+    dataset -> data/pretraite/nlmeans_224/ (à exécuter sur Colab).
+
 --------------------------------------------------------------------
  À FAIRE
 --------------------------------------------------------------------
-
-[ ] Étape 3 - Prétraitement d'images                               [VPO]
-    Redimensionnement, normalisation, égalisation d'histogramme
-    (CLAHE), filtres de débruitage, avec comparaisons avant / après.
 
 [ ] Étape 4 - Segmentation par seuillage + morphologie             [VPO]
     Seuillage d'Otsu, ouverture / fermeture morphologique, contours,
