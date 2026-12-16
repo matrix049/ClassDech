@@ -46,7 +46,7 @@ Statut :
  À FAIRE
 --------------------------------------------------------------------
 
-[ ] Étape 4 - Segmentation par seuillage + morphologie             [VPO]
+[x] Étape 4 - Segmentation par seuillage + morphologie             [VPO]
     Seuillage d'Otsu, ouverture / fermeture morphologique, contours,
     recadrage sur l'objet. Utile car l'EDA a montré que la couleur
     du fond dépend de la classe (risque de biais).
