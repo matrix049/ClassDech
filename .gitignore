@@ -1,5 +1,7 @@
-# Datasets (trop lourds pour git : à télécharger séparément, voir README)
+# Jeux de données (trop lourds pour git : à télécharger séparément, voir README)
 data/
+*.rar
+*.zip
 
 # Python / Jupyter
 __pycache__/

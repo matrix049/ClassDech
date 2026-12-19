@@ -20,7 +20,7 @@ CIBLE_TOTAL_MS = 200   # étude des besoins : >= 5 images/s de bout en bout
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 JOURNAL = Path(__file__).resolve().parent.parent / "journal" / "predictions.csv"
 
-st.set_page_config(page_title="Tri des déchets", page_icon="♻️", layout="wide")
+st.set_page_config(page_title="Tri des déchets", layout="wide")
 
 
 @st.cache_resource
@@ -57,7 +57,7 @@ if not (DOSSIER_MODELES / "modele_deploiement.onnx").exists():
 clf = charger_classifieur()
 infos = clf.infos
 
-st.title("♻️ Classification de déchets pour le tri automatisé")
+st.title("Classification de déchets pour le tri automatisé")
 st.caption(f"Modèle local **{infos['modele']} {infos.get('version', '')}** ({infos['moteur']}, "
            f"empreinte {infos.get('sha256', '?')[:12]}…), F1-macro sur le test RealWaste : "
            f"**{infos['F1-macro']:.3f}**, exactitude : **{infos['exactitude']:.1%}**")
@@ -121,10 +121,10 @@ gauche.image(img, caption=legende, width="stretch")
 with droite:
     nom, consigne = CONSIGNES.get(classe, (classe, "?"))
     if automatique:
-        st.success(f"### {nom}\nConfiance : **{proba:.0%}**\n\n➡️ **{consigne}**")
+        st.success(f"### {nom}\nConfiance : **{proba:.0%}**\n\nConsigne : **{consigne}**")
     else:
         st.warning(f"### Incertain : {nom} ?\nConfiance : **{proba:.0%}** (seuil : {seuil:.0%})\n\n"
-                   f"➡️ **Orienter vers le tri manuel**")
+                   f"Consigne : **orienter vers le tri manuel**")
 
     st.markdown("**Les 3 classes les plus probables**")
     top3 = pd.DataFrame({"classe": [CONSIGNES.get(c, (c,))[0] for c in res["classes"][:3]],
@@ -139,9 +139,9 @@ with droite:
     c3.metric("Inférence", f"{res['inference_ms']:.1f} ms")
     c4.metric("Total", f"{total_ms:.1f} ms")
     if total_ms <= CIBLE_TOTAL_MS:
-        st.caption(f"✅ Dans la cible de {CIBLE_TOTAL_MS} ms par objet ({1000 / total_ms:.0f} images/s possibles).")
+        st.caption(f"Dans la cible de {CIBLE_TOTAL_MS} ms par objet ({1000 / total_ms:.0f} images/s possibles).")
     else:
-        st.caption(f"⚠️ Au-delà de la cible de {CIBLE_TOTAL_MS} ms par objet.")
+        st.caption(f"Au-delà de la cible de {CIBLE_TOTAL_MS} ms par objet.")
 
 if JOURNAL.exists():
     with st.expander("Journal des prédictions (10 dernières)"):

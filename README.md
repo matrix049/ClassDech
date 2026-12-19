@@ -17,7 +17,6 @@ Projet réalisé pour deux matières : **Vision par ordinateur** et **Développe
 | `docs/Rapport_Developpement_application_intelligente.pdf` | Rapport de Développement d'application intelligente : besoins, protocole, entraînement, déploiement ONNX, application | |
 | `docs/Presentation_Vision_par_ordinateur.pptx` / `.pdf` | Présentation de soutenance de Vision par ordinateur (15 diapositives, notes de l'orateur incluses) | |
 | `docs/Presentation_Developpement_application_intelligente.pptx` / `.pdf` | Présentation de soutenance de Développement d'application intelligente (18 diapositives, notes de l'orateur incluses) | |
-| `Etapes_du_projet.txt` | Plan et avancement du projet | |
 
 ## Lancer l'application de démonstration
 
@@ -28,7 +27,7 @@ streamlit run app/app.py
 
 L'application s'ouvre dans le navigateur. On choisit une photo (fichier, webcam, ou une image du test RealWaste si le dossier `data/` est présent) ; elle affiche la classe prédite, la consigne de tri, la confiance, les 3 classes les plus probables et le temps de calcul. En dessous du seuil de confiance réglable, l'objet est orienté vers le tri manuel.
 
-## Datasets
+## Jeux de données
 
 Les images ne sont pas versionnées (trop lourdes). Sur Colab, la première cellule du notebook principal les télécharge automatiquement. Sur un PC, il faut les placer ainsi :
 
@@ -44,7 +43,7 @@ data/
         └── ...
 ```
 
-- **RealWaste** : UCI Machine Learning Repository (dataset « RealWaste »)
+- **RealWaste** : UCI Machine Learning Repository (jeu de données « RealWaste »)
 - **TrashNet** : `dataset-resized.zip` du dépôt GitHub `garythung/trashnet`
 
 Après nettoyage (étape 2) : 7 273 images (RealWaste 4 750, TrashNet 2 523).
