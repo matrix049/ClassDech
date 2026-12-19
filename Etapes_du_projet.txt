@@ -71,15 +71,15 @@ Statut :
     Entraîner sur TrashNet, tester sur RealWaste (6 classes communes).
     Tests de robustesse : lumière, flou, bruit.
 
-[ ] Étape 10 - Choix du modèle pour le temps réel                  [DAI]
+[x] Étape 10 - Choix du modèle pour le temps réel                  [DAI]
     Latence mesurée comparée à la cible (<= 100 ms). Optimisation du
     modèle (quantification, export ONNX).
 
-[ ] Étape 11 - Application démo                                    [DAI]
+[x] Étape 11 - Application démo                                    [DAI]
     Petite interface (Streamlit ou Gradio) : photo ou webcam ->
     classe prédite + score de confiance + temps de calcul.
 
-[ ] Étape 12 - Analyse critique des limites                 [VPO + DAI]
+[x] Étape 12 - Analyse critique des limites                 [VPO + DAI]
     Conditions d'acquisition, généralisation, biais des datasets,
     objets qui se chevauchent.
 

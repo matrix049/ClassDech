@@ -1,0 +1,35 @@
+{
+  "modele": "EfficientNet-B0",
+  "version": "1.0.0",
+  "moteur": "ONNX FP32",
+  "date": "2026-12-19",
+  "sha256": "aea503b6b2978929e2e14124e644cf610f6b46691fa312a190690cc3ef554ae7",
+  "classes": [
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Miscellaneous Trash",
+    "Paper",
+    "Plastic",
+    "Textile Trash",
+    "Vegetation"
+  ],
+  "taille": 224,
+  "moyenne": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "ecart_type": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "exactitude": 0.9243,
+  "F1-macro": 0.9309,
+  "rappel minimum": 0.8571,
+  "p95 inférence (ms)": 8.3847,
+  "p95 chaîne complète (ms)": 17.4164,
+  "processeur": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz"
+}

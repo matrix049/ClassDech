@@ -10,9 +10,14 @@ __pycache__/
 *.pt
 *.pth
 *.onnx
+# sauf le modèle choisi à l'étape 10, utilisé par l'application de démonstration
+!modeles/modele_deploiement.onnx
 
 # Fichiers temporaires Office / système
 ~$*
 *.tmp
 Thumbs.db
 desktop.ini
+
+# journal des prédictions de l'application (étape 11)
+journal/
