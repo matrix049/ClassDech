@@ -13,6 +13,8 @@ Projet réalisé pour deux matières : **Vision par ordinateur** et **Développe
 | `app/` | Étape 11 : application de démonstration Streamlit (`classifieur.py` = couche service, `app.py` = interface) | PC de déploiement |
 | `modeles/modele_deploiement.onnx` + `.json` | Modèle choisi à l'étape 10 et son manifeste (version, empreinte SHA-256, scores, temps mesurés) | utilisé par l'application |
 | `docs/Etude_des_besoins.docx` | Étude des besoins : acteurs, besoins fonctionnels et non fonctionnels, scénario temps réel | |
+| `docs/Rapport_Vision_par_ordinateur.docx` / `.pdf` | Rapport de Vision par ordinateur : exploration, prétraitement, segmentation, descripteurs, CNN, écart labo / réel | |
+| `docs/Rapport_Developpement_application_intelligente.docx` / `.pdf` | Rapport de Développement d'application intelligente : besoins, protocole, entraînement, déploiement ONNX, application | |
 | `Etapes_du_projet.txt` | Plan et avancement du projet | |
 
 ## Lancer l'application de démonstration
