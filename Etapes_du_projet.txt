@@ -59,15 +59,15 @@ Statut :
     Caractéristiques "à la main" (histogramme de couleurs, HOG, LBP)
     + classifieur SVM / Random Forest.
 
-[ ] Étape 7 - Volet 1 : architectures légères                [DAI + VPO]
+[x] Étape 7 - Volet 1 : architectures légères                [DAI + VPO]
     MobileNetV3, EfficientNet-B0, ShuffleNetV2... Mesurer pour chacune :
     précision, F1, nombre de paramètres, temps d'inférence sur CPU.
 
-[ ] Étape 8 - Volet 2 : notre propre CNN                     [VPO + DAI]
+[x] Étape 8 - Volet 2 : notre propre CNN                     [VPO + DAI]
     Concevoir un CNN couche par couche en justifiant chaque choix,
     l'entraîner et le comparer au volet 1.
 
-[ ] Étape 9 - Écart labo / réel                                    [VPO]
+[x] Étape 9 - Écart labo / réel                                    [VPO]
     Entraîner sur TrashNet, tester sur RealWaste (6 classes communes).
     Tests de robustesse : lumière, flou, bruit.
 
