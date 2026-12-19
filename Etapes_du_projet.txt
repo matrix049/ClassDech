@@ -51,11 +51,11 @@ Statut :
     recadrage sur l'objet. Utile car l'EDA a montré que la couleur
     du fond dépend de la classe (risque de biais).
 
-[ ] Étape 5 - Protocole commun                                     [DAI]
+[x] Étape 5 - Protocole commun                                     [DAI]
     Découpage train / validation / test identique pour tous les
     modèles, augmentation de données, gestion du déséquilibre.
 
-[ ] Étape 6 - Méthode classique (référence)                        [VPO]
+[x] Étape 6 - Méthode classique (référence)                        [VPO]
     Caractéristiques "à la main" (histogramme de couleurs, HOG, LBP)
     + classifieur SVM / Random Forest.
 
