@@ -1,0 +1,16 @@
+# Tout le projet : les deux notebooks et l'application.
+# Pour une carte graphique NVIDIA, installer d'abord PyTorch avec CUDA depuis https://pytorch.org
+torch>=2.4
+torchvision>=0.19
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+opencv-python>=4.8
+pillow>=10.0
+tqdm>=4.66
+onnx>=1.16
+onnxruntime>=1.18
+streamlit>=1.40
+ipykernel>=6.29

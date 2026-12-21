@@ -1,5 +1,10 @@
-# Jeux de données (trop lourds pour git : à télécharger séparément, voir README)
-data/
+# Jeux de données : les images sont trop lourdes pour git (voir data/LISEZMOI.md).
+# On versionne seulement les instructions, le script de téléchargement et les CSV
+# (liste propre, découpage figé, boîtes de segmentation).
+data/*
+!data/LISEZMOI.md
+!data/telecharger_donnees.py
+!data/*.csv
 *.rar
 *.zip
 
@@ -8,12 +13,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Modèles entraînés
-*.pt
-*.pth
-*.onnx
-# sauf le modèle choisi à l'étape 10, utilisé par l'application de démonstration
-!modeles/modele_deploiement.onnx
 
 # Fichiers temporaires Office / système
 ~$*
